@@ -1,4 +1,10 @@
-# MeghLabs
+<p align="center">
+  <img src="banner.svg" alt="MeghLabs" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&lines=Apps+%E2%80%A2+Websites+%E2%80%A2+EXE+Software;AI+Expert+%E2%80%A2+Agents+%E2%80%A2+Automation;Building+hard+projects+from+Bangladesh" alt="MeghLabs typing animation" />
+</p>
 
 ### Apps • Websites • EXE Software • AI
 
